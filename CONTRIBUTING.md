@@ -14,8 +14,8 @@ Thank you for your interest in contributing to Chrome Profile Generator! This do
 1. Fork the repository on GitHub
 2. Clone your fork locally:
    ```bash
-   git clone https://github.com/yourusername/ChromeProfileGenerator.git
-   cd ChromeProfileGenerator
+   git clone https://github.com/mscrafi/chrome-profile-generator.git
+   cd chrome-profile-generator
    ```
 3. Build and test the app:
    ```bash

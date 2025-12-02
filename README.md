@@ -58,15 +58,15 @@ A modern macOS application built with SwiftUI that creates custom Chrome browser
 ## Installation
 
 ### Option 1: Download Release (Recommended)
-1. Download the latest release from the [Releases page](../../releases)
+1. Download the latest release from the [Releases page](https://github.com/mscrafi/chrome-profile-generator/releases)
 2. Unzip the downloaded file
 3. Move `Chrome Profile Generator.app` to your Applications folder
 4. Right-click and select "Open" for the first launch (to bypass Gatekeeper)
 
-### Option 2: Build from Source
+### Build from Source
 ```bash
-git clone https://github.com/yourusername/ChromeProfileGenerator.git
-cd ChromeProfileGenerator
+git clone https://github.com/mscrafi/chrome-profile-generator.git
+cd chrome-profile-generator
 ./scripts/build.sh bundle
 ```
 
@@ -196,9 +196,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- 🐛 **Bug Reports**: [Open an issue](../../issues/new?template=bug_report.md)
-- 💡 **Feature Requests**: [Open an issue](../../issues/new?template=feature_request.md)
-- 💬 **Questions**: [Discussions](../../discussions)
+- 🐛 **Bug Reports**: [Open an issue](https://github.com/mscrafi/chrome-profile-generator/issues/new?template=bug_report.md)
+- 💡 **Feature Requests**: [Open an issue](https://github.com/mscrafi/chrome-profile-generator/issues/new?template=feature_request.md)
+- 💬 **Questions**: [Discussions](https://github.com/mscrafi/chrome-profile-generator/discussions)
 
 ---
 

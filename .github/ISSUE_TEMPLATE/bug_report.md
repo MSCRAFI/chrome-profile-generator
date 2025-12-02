@@ -29,7 +29,7 @@ If applicable, add screenshots to help explain your problem.
 - **macOS Version**: [e.g. macOS 13.0 Ventura]
 - **Chrome Version**: [e.g. Chrome 108.0.5359.124]
 - **App Version**: [e.g. 2.0.0]
-- **Installation Method**: [App Store / GitHub Release / Built from Source]
+- **Installation Method**: [GitHub Release / Built from Source]
 
 ## Chrome Installation Details
 - **Chrome Path**: [e.g. /Applications/Google Chrome.app]
